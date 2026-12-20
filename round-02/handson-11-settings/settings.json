@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./給与_ダミー.csv)"
+    ]
+  }
+}
