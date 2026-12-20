@@ -37,7 +37,6 @@ CLAUDE.md は「頼む」もの。Claude の判断で守るので、守られな
 ## 見本
 
 - [settings.json](settings.json) — Claude が書く設定の見本。書き方は覚えなくてよい。Claude に書かせます
-- [CLAUDE.md](CLAUDE.md) — ハンズオン⑪を終えたときの CLAUDE.md の見本（⑩から変わりません）
 
 `.json`（ジェイソン）は、設定を書くための決まった書式の文字ファイルです。Markdown と同じく、ただの文字です。
 
