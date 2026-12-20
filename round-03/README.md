@@ -20,5 +20,5 @@
 
 ## APIキーについて
 
-APIキーは、Windows の資格情報マネージャーに **PowerShell で** 入れます（⑬の [windows-credential-setup.md](handson-13-redmine-read/windows-credential-setup.md)）。
+APIキーは、Windows の資格情報マネージャーに **Windows PowerShell で** 登録します。登録のルールと手順は、⑬以降の各フォルダの CLAUDE.md の「APIキー」の節に最初から書いてあり、Claude がその手順で案内します（人向けの説明は⑬の [windows-credential-setup.md](handson-13-redmine-read/windows-credential-setup.md)）。
 コントロールパネルの画面から入れると、長いキー（Wiki.js など）が黙って空で保存されることがあるためです。
