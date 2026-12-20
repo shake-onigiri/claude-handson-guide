@@ -1,0 +1,5 @@
+# Git に記録しないもの（claude-hands-on の .gitignore の見本）
+名簿.csv
+*.xlsx
+*.docx
+規程メモ.md

@@ -1,17 +1,24 @@
-# 第3回 APIキーを Windows の資格情報マネージャーにしまう
+# 第3回 フォルダの外へ
 
-Claude Code（Windows）から社内システムの API を使うときに、APIキーを **Windows の資格情報マネージャー** にしまい、
-Claude には **キーの名前だけ** を教えるための手順とスクリプトです。
+記録する（Git）・共有の棚に置く（GitHub）・社内のシステムとつなぐ（API）・ブラウザを任せる（Claude in Chrome）。
+ハンズオンごとにフォルダを分けています。番号は第1回・第2回からの続きです。
 
-| ファイル | 中身 |
+| ハンズオン | 中身 |
 |---|---|
-| [windows-credential-setup.md](windows-credential-setup.md) | **手順書。まずこれを読む。** PowerShell でキーを入れる・確かめる・消す |
-| [samples/CLAUDE.md](samples/CLAUDE.md) | 作業フォルダの CLAUDE.md に写す「APIキー」の節のサンプル |
-| [scripts/Save-ApiKey.ps1](scripts/Save-ApiKey.ps1) | キーを、画面に出さずに受け取って保存する |
-| [scripts/Test-ApiKey.ps1](scripts/Test-ApiKey.ps1) | キーがあるかを、値を出さずに文字数だけで確かめる |
-| [scripts/Remove-ApiKey.ps1](scripts/Remove-ApiKey.ps1) | 使わなくなったキーを消す |
-| [scripts/CredentialStore.ps1](scripts/CredentialStore.ps1) | 上の3つと Claude が使う関数（`Get-ApiKey` など） |
+| [⑫ 公開ページを集めて表にする](handson-12-browser/) | Claude in Chrome で公開ページを読み、出典つきの表を保存する |
+| [⑬ Redmine のチケットを一覧にする（GET）](handson-13-redmine-read/) | APIキーを資格情報マネージャーにしまい、API で読む |
+| [⑭ 練習用プロジェクトにチケットを作る（POST）](handson-14-redmine-create/) | API で作る。練習用の場所でだけ |
+| [⑮ Wiki.js で規程を探してまとめる](handson-15-wikijs-read/) | 管理者から受け取ったキーで、API で読む |
+| [⑯ 記録して、壊して、戻す](handson-16-git/) | Git で記録し、元に戻す |
+| [⑰ 2つのファイルをメモ帳で開き比べる](handson-17-text-binary/) | テキストとバイナリの違いを自分の目で見る |
+| [⑱ GitHub に上げる](handson-18-github/) | 上げないものを .gitignore で外し、非公開のリポジトリに上げる |
 
-- このリポジトリに、キーや社内の情報は入っていません
-- 管理者の権限は要りません。Windows に最初から入っている Windows PowerShell 5.1 で動きます
-- スクリプトは Windows の標準の仕組み（`advapi32.dll` の `CredWrite` / `CredRead` / `CredDelete`）を呼ぶだけで、ネットワークには何も送りません
+## 各フォルダの CLAUDE.md
+
+各フォルダの `CLAUDE.md` は、**そのハンズオンを終えたときの、claude-hands-on の CLAUDE.md の見本** です。
+第2回で作った決まりに、⑫から順に足した決まりを積み上げています。自分の CLAUDE.md と見比べて、足りない行を写して使ってください。
+
+## APIキーについて
+
+APIキーは、Windows の資格情報マネージャーに **PowerShell で** 入れます（⑬の [windows-credential-setup.md](handson-13-redmine-read/windows-credential-setup.md)）。
+コントロールパネルの画面から入れると、長いキー（Wiki.js など）が黙って空で保存されることがあるためです。

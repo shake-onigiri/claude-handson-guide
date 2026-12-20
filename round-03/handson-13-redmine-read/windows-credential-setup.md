@@ -40,7 +40,7 @@ Redmine のキー（40 文字）は画面からでも入りますが、Wiki.js �
 ```powershell
 cd $HOME
 git clone https://github.com/shake-onigiri/claude-handson-guide.git
-cd $HOME\claude-handson-guide\round-03
+cd $HOME\claude-handson-guide\round-03\handson-13-redmine-read
 ```
 
 > Git が無い場合は、GitHub のページの「Code」→「Download ZIP」で取って展開し、できたフォルダの名前を `claude-handson-guide` にして `C:\Users\<あなたのユーザー名>\` に置いてください。
@@ -55,7 +55,7 @@ cd $HOME\claude-handson-guide\round-03
 
 ### 3. PowerShell でキーを保存する
 
-手順 1 の窓（場所が `claude-handson-guide\round-03`）で、次を実行します。`REDMINE_API_KEY` はキーの名前です。
+手順 1 の窓（場所が `claude-handson-guide\round-03\handson-13-redmine-read`）で、次を実行します。`REDMINE_API_KEY` はキーの名前です。
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Save-ApiKey.ps1 -Name REDMINE_API_KEY
@@ -99,7 +99,7 @@ cmdkey /list:REDMINE_API_KEY
 
 ### 6. Claude にキーの名前と使い方を教える
 
-作業フォルダの CLAUDE.md に、[samples/CLAUDE.md](samples/CLAUDE.md) の「APIキー」の節を写します。
+作業フォルダの CLAUDE.md に、[CLAUDE.md](CLAUDE.md) の「APIキー」の節を写します。
 Claude は `Get-ApiKey` でキーを変数に入れ、その変数を API に渡します。コマンドにも画面にも、キーの値は出ません。
 
 Claude が許可を求めてきたら、コマンドの中に **キーの値そのものが書かれていないか** を読んでから許可してください。書かれていたら「拒否」します。
